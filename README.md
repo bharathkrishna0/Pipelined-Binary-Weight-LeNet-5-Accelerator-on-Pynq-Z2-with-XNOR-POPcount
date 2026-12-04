@@ -159,10 +159,6 @@ As the testbench runs, it writes each layer's outputs to text files (`pool11.txt
 
 ---
 
-## Credits
-
-The RTL in `Lenet.srcs/` is based on a LeNet-5 RTL design by **YzTong (UESTC, 2018)**, as the file headers credit. It has been ported to Vivado 2025.1 for this project.
-
 ## License
 
 [MIT](LICENSE) © 2026 Bharath Krishna
